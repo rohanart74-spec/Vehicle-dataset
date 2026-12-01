@@ -3,7 +3,7 @@ Day 1-4 AI/ML project(Regression)
 
 pip install pandas numpy matplotlib seaborn scikit-learn
 
-#1
+# 1
 import pandas as pd
 
 # Load CSV file from your computer
@@ -16,7 +16,7 @@ print(df.head())
 print(df.info())
 
 
-#2
+# 2
 
 import kagglehub
 from kagglehub import KaggleDatasetAdapter
@@ -30,7 +30,7 @@ df = kagglehub.dataset_load(
 print(df.head())
 
 
-#3
+# 3
 import matplotlib.pyplot as plt
 import seaborn as sns
 
